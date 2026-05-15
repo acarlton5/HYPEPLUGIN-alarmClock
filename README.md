@@ -16,7 +16,7 @@ A DankMaterialShell widget for alarms, stopwatch and timer.
 
 ### From Plugin Registry (Recommended)
 ```bash
-dms plugins install alarmClock
+hype plugins install alarmClock
 # or install using the plugins tab on DMS settings
 ```
 
